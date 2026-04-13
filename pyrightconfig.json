@@ -1,0 +1,7 @@
+{
+    "include": ["."],
+    "exclude": ["**/__pycache__", "**/node_modules", "**/.venv", "**/venv"],
+    "pythonVersion": "3.9",
+    "reportMissingImports": true,
+    "reportMissingModuleSource": false
+}
